@@ -9,6 +9,7 @@ export async function getProfileByUsername(username: string) {
   try {
     const user = await prisma.user.findUnique({
       where: { username: username },
+      //this is a modification
       select: {
         id: true,
         name: true,
